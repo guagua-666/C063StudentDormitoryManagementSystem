@@ -1,0 +1,83 @@
+<p><h1 align="center">63.学生寝室管理系统</h1></p>
+
+###  获取完整源码和sql数据库文件（完全免费）: 微信: littlepinia88 qq：1104515926
+###  所有项目以及源代码本人均调试运行无问题 可支持远程安装部署调试、定制修改、代码讲解
+
+## 项目介绍
+
+基于ssm的学生寝室管理系统：前端vue、elementui，后端 maven、springmvc、spring、mybatis，集成公告信息管理、寝室信息管理、学生管理、寝室安排、寝室报修维修等功能于一体的系统。
+
+### 访问与账号
+
+- 登录地址：http://localhost:8080/ssm6f770/admin/dist/index.html#/login
+- 管理员：admin 1
+- 学生：001 1
+
+### 技术实现
+
+- 前端：Vue.js + Element UI
+- 后端：SpringMVC + Spring
+- 数据访问：MyBatis
+- 项目类型：SpringMVC Web 应用
+
+### 核心代码模块
+
+- 核心类：CommonController、ConfigController、FileController、GonggaoxinxiController、QinshianpaiController、QinshibaoxiuController、QinshixinxiController、UserController、WeixiugongController、WeixiuqingkuangController、XueshengController、CommonDao
+- 页面文件：index.html、App.vue、BreadCrumbs.vue、Editor.vue、FileUpload.vue、HomeCard.vue、HomeChart.vue、HomeComment.vue、HomeProgress.vue、IndexAside.vue
+
+### 主要功能
+
+#### 管理员
+
+- 个人中心：密码修改，个人信息查看与修改
+- 公告信息管理：公告信息的增删改查，图片上传，内容富文本编辑
+- 寝室管理：寝室信息的增删改查，寝室图片上传
+- 学生信息管理：学生信息的增删改查
+- 寝室安排：寝室安排记录列表查询，多条件查询，记录删除，信息修改，查看详情
+- 维修工管理：维修工信息的增删改查，设置密码可以在系统中登录
+- 寝室报修管理：报修记录查询，多条件查询，记录内容修改和删除，附件下载
+- 维修情况管理：维修记录查询，多条件查询，记录内容修改和删除
+- 管理员管理：管理员信息的增删改查，设置密码可以在系统中登录
+
+#### 学生
+
+- 个人中心：密码修改，个人信息查看与修改
+- 公告查询：公告列表，公告详情
+- 寝室安排：寝室安排记录查询，多条件查询
+- 寝室报修管理：报修信息的增删改查，支持附件上传，可以选择对应的维修工维修
+- 维修情况：维修记录查询，跟踪维修进度
+
+#### 维修工
+
+- 个人中心：密码修改，个人信息查看与修改
+- 公告查询：公告列表，公告详情
+- 寝室报修管理：报修记录查询，多条件查询，附件下载
+- 维修情况：维修记录查询，跟踪维修进度
+
+## 环境
+
+- <b>IntelliJ IDEA 2021.3</b>
+
+- <b>Mysql 5.7.26</b>
+
+- <b>Tomcat 7.0.73</b>
+
+- <b>JDK 1.8</b>
+
+- <b>node v14.14.0</b>
+
+
+## 运行截图
+![](screenshot/1.png)
+
+![](screenshot/2.png)
+
+![](screenshot/3.png)
+
+![](screenshot/4.png)
+
+![](screenshot/5.png)
+
+![](screenshot/6.png)
+
+![](screenshot/7.png)
